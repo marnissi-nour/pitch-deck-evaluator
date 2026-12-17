@@ -3,7 +3,7 @@ const https = require("https");
 const fs = require("fs");
 const path = require("path");
 
-const MISTRAL_API_KEY = (process.env.MISTRAL_API_KEY || "psSBMGycU85IpFADHsRD3ULbH2e1wUYR")
+const MISTRAL_API_KEY = (process.env.MISTRAL_API_KEY || "")
   .trim()
   .replace(/[\u200B-\u200D\uFEFF]/g, ""); // strip zero-width space/joiner/BOM artifacts from copy-paste
 const MISTRAL_MODEL = (process.env.MISTRAL_MODEL || "mistral-large-latest").trim();
